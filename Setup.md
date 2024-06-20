@@ -7,11 +7,8 @@ sudo apt install python3-dev
 sudo apt install pip
 ```
 ## UHD
-Can be read about here: [UHD](https://files.ettus.com/manual/page_install.html). 
-```
-sudo apt-get install libuhd-dev uhd-host
-sudo apt-get install -y python3-uhd 
-```
+Clone the [AntSDR UHD repo](https://github.com/MicroPhase/antsdr_uhd) and run their [Quick start guide](https://github.com/MicroPhase/antsdr_uhd). 
+
 ## SoapySDR
 ```
 sudo apt-get install cmake g++ libpython3-dev python3-numpy swig
