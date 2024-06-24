@@ -1,10 +1,6 @@
 Welcome to the RF wiki!
 
-# Prerequisites
+A complete guide on how to set up the project can be found under [User Manual](https://github.com/acoustic-warfare/RF/wiki/User-Manual).
 
 To set up all prerequisites for the project visit the [Setup](https://github.com/acoustic-warfare/RF/wiki/Setup) page. 
-
-# Cloning the github repository  
-
-[Follow this link for guide on cloning repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository#cloning-a-repository).  
 
