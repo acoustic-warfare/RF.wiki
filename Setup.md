@@ -22,7 +22,23 @@ sudo make install -j`nproc`
 sudo ldconfig #needed on debian systems
 SoapySDRUtil --info
 ```
+## Aactivator
+install .deb file from [aactivator github releases](https://github.com/Yelp/aactivator/releases)
+```
+sudo apt install /$HOME/Downloads/aactivator_2.0.0_all.deb
+sudo apt install pip
+sudo apt install mlocate
+sudo apt autoremove
+pip install --upgrade virtualenv
+```
+Lastly add in the .zshrc or .bashrc file
+```
+eval "$(aactivator init)"
+```
+Now when you enter the project directory a activation script will create a virtual environment and more. 
+
 ## Python libraries
+If the activation script failed the required python packages are installed using:
 ```
 pip install numpy
 pip install matplotlib
