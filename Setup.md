@@ -9,19 +9,6 @@ sudo apt install pip
 ## UHD
 Clone the [AntSDR UHD repo](https://github.com/MicroPhase/antsdr_uhd) and run their [Quick start guide](https://github.com/MicroPhase/antsdr_uhd). 
 
-## SoapySDR
-```
-sudo apt-get install cmake g++ libpython3-dev python3-numpy swig
-git clone https://github.com/pothosware/SoapySDR.git
-cd SoapySDR
-mkdir build
-cd build
-cmake ..
-make -j`nproc`
-sudo make install -j`nproc`
-sudo ldconfig #needed on debian systems
-SoapySDRUtil --info
-```
 ## Aactivator
 install .deb file from [aactivator github releases](https://github.com/Yelp/aactivator/releases)
 ```
