@@ -13,7 +13,8 @@ sudo apt install pip
 Run ```git submodule update --init``` from within the RF repo to init the heimdall daq firmware submodule
 
 2. Install custom KrakenRF RTL-SDR kernel driver
-```git clone https://github.com/krakenrf/librtlsdr
+```
+git clone https://github.com/krakenrf/librtlsdr
 cd librtlsdr
 sudo cp rtl-sdr.rules /etc/udev/rules.d/rtl-sdr.rules
 mkdir build
@@ -22,7 +23,8 @@ cmake ../ -DINSTALL_UDEV_RULES=ON
 make
 sudo ln -s ~/librtlsdr/build/src/rtl_test /usr/local/bin/kraken_test
 
-echo 'blacklist dvb_usb_rtl28xxu' | sudo tee --append /etc/modprobe.d/blacklist-dvb_usb_rtl28xxu.conf```
+echo 'blacklist dvb_usb_rtl28xxu' | sudo tee --append /etc/modprobe.d/blacklist-dvb_usb_rtl28xxu.conf
+```
 
 Restart the system ```sudo reboot```
 
