@@ -8,15 +8,36 @@ sudo apt install pip
 ```
 ## Kraken
 
-clone the [RF repo](https://github.com/acoustic-warfare/RF)
+1. Clone the [RF repo](https://github.com/acoustic-warfare/RF)
 
-run ```git submodule update --init``` from within the RF repo to init the heimdall daq firmware submodule
+Run ```git submodule update --init``` from within the RF repo to init the heimdall daq firmware submodule
 
-navigate to ```RF/src/kraken/heimdall_daq_fw/Firmware/_daq_core``` and run ```make``` to build the data acquisition firmware
+2. Install custom KrakenRF RTL-SDR kernel driver
+```git clone https://github.com/krakenrf/librtlsdr
+cd librtlsdr
+sudo cp rtl-sdr.rules /etc/udev/rules.d/rtl-sdr.rules
+mkdir build
+cd build
+cmake ../ -DINSTALL_UDEV_RULES=ON
+make
+sudo ln -s ~/librtlsdr/build/src/rtl_test /usr/local/bin/kraken_test
 
-navigate back into root of the repo and run ```docker build -t kraken .``` to build the docker image
+echo 'blacklist dvb_usb_rtl28xxu' | sudo tee --append /etc/modprobe.d/blacklist-dvb_usb_rtl28xxu.conf ```
 
-to run the krakensdr direction of arrival code run ```./start.sh```
+Restart the system ```sudo reboot```
+
+3. navigate to ```RF/src/kraken/heimdall_daq_fw/Firmware/_daq_core``` 
+
+Copy librtlsdr library and includes to the _daq_core folder
+```cp ~/librtlsdr/build/src/librtlsdr.a .
+cp ~/librtlsdr/include/rtl-sdr.h .
+cp ~/librtlsdr/include/rtl-sdr_export.h .```
+
+Run ```make``` to build the data acquisition firmware
+
+4. Navigate back into root of the repo and run ```docker build -t kraken .``` to build the docker image
+
+5. To run the krakensdr direction of arrival code run ```./start.sh```
 
 ## UHD
 Clone the [AntSDR UHD repo](https://github.com/MicroPhase/antsdr_uhd) and run their [Quick start guide](https://github.com/MicroPhase/antsdr_uhd). 
