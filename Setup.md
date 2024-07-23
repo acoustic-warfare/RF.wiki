@@ -31,9 +31,11 @@ Restart the system ```sudo reboot```
 3. navigate to ```RF/src/kraken/heimdall_daq_fw/Firmware/_daq_core``` 
 
 Copy librtlsdr library and includes to the _daq_core folder
-```cp ~/librtlsdr/build/src/librtlsdr.a .
+```
+cp ~/librtlsdr/build/src/librtlsdr.a .
 cp ~/librtlsdr/include/rtl-sdr.h .
-cp ~/librtlsdr/include/rtl-sdr_export.h .```
+cp ~/librtlsdr/include/rtl-sdr_export.h .
+```
 
 Run ```make``` to build the data acquisition firmware
 
