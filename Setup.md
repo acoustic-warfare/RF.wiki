@@ -6,6 +6,18 @@ sudo apt install python3
 sudo apt install python3-dev
 sudo apt install pip
 ```
+## Kraken
+
+clone the [RF repo](https://github.com/acoustic-warfare/RF)
+
+run 'git submodule update --init' from within the RF repo to init the heimdall daq firmware submodule
+
+navigate to 'RF/src/kraken/heimdall_daq_fw/Firmware/_daq_core' and run 'make' to build the data acquisition firmware
+
+navigate back into root of the repo and run 'docker build -t kraken .' to build the docker image
+
+to run the krakensdr direction of arrival code run './start.sh'
+
 ## UHD
 Clone the [AntSDR UHD repo](https://github.com/MicroPhase/antsdr_uhd) and run their [Quick start guide](https://github.com/MicroPhase/antsdr_uhd). 
 
