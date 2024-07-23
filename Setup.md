@@ -22,7 +22,7 @@ cmake ../ -DINSTALL_UDEV_RULES=ON
 make
 sudo ln -s ~/librtlsdr/build/src/rtl_test /usr/local/bin/kraken_test
 
-echo 'blacklist dvb_usb_rtl28xxu' | sudo tee --append /etc/modprobe.d/blacklist-dvb_usb_rtl28xxu.conf ```
+echo 'blacklist dvb_usb_rtl28xxu' | sudo tee --append /etc/modprobe.d/blacklist-dvb_usb_rtl28xxu.conf```
 
 Restart the system ```sudo reboot```
 
