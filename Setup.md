@@ -51,9 +51,16 @@ To be able to use python with Pluto you need to install the adi library. This ca
 
 `pip install pyadi-iio`
 
-and then in the terminal or your file write:
+and then to use the library:
 
-`import adi`
+```
+import adi
+# Create device from specific uri address
+sdr = adi.ad9361(uri="ip:192.168.2.1")
+# Get data from transceiver
+data = sdr.rx()
+
+```
 
 ## UHD
 Clone the [AntSDR UHD repo](https://github.com/MicroPhase/antsdr_uhd) and run their [Quick start guide](https://github.com/MicroPhase/antsdr_uhd). 
