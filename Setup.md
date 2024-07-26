@@ -54,6 +54,10 @@ To be able to use python with Pluto you need to install the adi library. This ca
 
 `pip install pyadi-iio`
 
+and then in the terminal or your file write:
+
+`import adi`
+
 ## Aactivator
 install .deb file from [aactivator github releases](https://github.com/Yelp/aactivator/releases)
 ```
