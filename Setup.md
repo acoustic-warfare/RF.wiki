@@ -43,9 +43,6 @@ Run ```make``` to build the data acquisition firmware
 
 5. To run the krakensdr direction of arrival code run ```./start.sh```
 
-## UHD
-Clone the [AntSDR UHD repo](https://github.com/MicroPhase/antsdr_uhd) and run their [Quick start guide](https://github.com/MicroPhase/antsdr_uhd). 
-
 ## PlutoSDR
 To use the PlutoSDR there is a quick guide on analogs [page](https://wiki.analog.com/university/tools/pluto/users/quick_start) to follow.
 
@@ -57,6 +54,9 @@ To be able to use python with Pluto you need to install the adi library. This ca
 and then in the terminal or your file write:
 
 `import adi`
+
+## UHD
+Clone the [AntSDR UHD repo](https://github.com/MicroPhase/antsdr_uhd) and run their [Quick start guide](https://github.com/MicroPhase/antsdr_uhd). 
 
 ## Aactivator
 install .deb file from [aactivator github releases](https://github.com/Yelp/aactivator/releases)
