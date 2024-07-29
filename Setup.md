@@ -14,6 +14,7 @@ Run ```git submodule update --init``` from within the RF repo to init the heimda
 
 2. Install custom KrakenRF RTL-SDR kernel driver
 ```
+cd ~/
 git clone https://github.com/krakenrf/librtlsdr
 cd librtlsdr
 sudo cp rtl-sdr.rules /etc/udev/rules.d/rtl-sdr.rules
