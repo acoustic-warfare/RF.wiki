@@ -19,12 +19,7 @@ pip install pyargus
 ## Kraken
 
 1. Get required linux packages 
-```
-sudo apt-get update && apt-get install -y \
-libzmq3-dev \
-libusb-1.0-0-dev \
-clang 
-```
+``` sudo apt-get install -y libzmq3-dev libusb-1.0-0-dev clang```
 2. Install kfr 
 ```
 git clone https://github.com/krakenrf/kfr /tmp/kfr && \
