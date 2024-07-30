@@ -18,6 +18,14 @@ pip install pyargus
 
 ## Kraken
 
+1. Get required linux packages 
+```
+sudo apt-get update && apt-get install -y \
+libzmq3-dev \
+libusb-1.0-0-dev \
+clang 
+```
+
 1. Clone the [RF repo](https://github.com/acoustic-warfare/RF)
 
 Run ```git submodule update --init``` from within the RF repo to init the heimdall daq firmware submodule
