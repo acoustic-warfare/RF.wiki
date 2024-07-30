@@ -27,10 +27,10 @@ git clone https://github.com/krakenrf/kfr /tmp/kfr && \
     cd /tmp/kfr/build && \
     cmake -DENABLE_CAPI_BUILD=ON -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_BUILD_TYPE=Release .. && \
     make && \
-    cp /tmp/kfr/build/lib/* /usr/local/lib && \
-    mkdir /usr/include/kfr && \
-    cp /tmp/kfr/include/kfr/capi.h /usr/include/kfr && \
-    ldconfig && \
+    sudo cp /tmp/kfr/build/lib/* /usr/local/lib && \
+    sudo mkdir /usr/include/kfr && \
+    sudo cp /tmp/kfr/include/kfr/capi.h /usr/include/kfr && \
+    sudo ldconfig && \
     rm -rf /tmp/kfr
 ```
 
