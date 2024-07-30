@@ -25,12 +25,25 @@ libzmq3-dev \
 libusb-1.0-0-dev \
 clang 
 ```
+2. Install kfr 
+```
+git clone https://github.com/krakenrf/kfr /tmp/kfr && \
+    mkdir /tmp/kfr/build && \
+    cd /tmp/kfr/build && \
+    cmake -DENABLE_CAPI_BUILD=ON -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_BUILD_TYPE=Release .. && \
+    make && \
+    cp /tmp/kfr/build/lib/* /usr/local/lib && \
+    mkdir /usr/include/kfr && \
+    cp /tmp/kfr/include/kfr/capi.h /usr/include/kfr && \
+    ldconfig && \
+    rm -rf /tmp/kfr
+```
 
-1. Clone the [RF repo](https://github.com/acoustic-warfare/RF)
+3. Clone the [RF repo](https://github.com/acoustic-warfare/RF)
 
 Run ```git submodule update --init``` from within the RF repo to init the heimdall daq firmware submodule
 
-2. Install custom KrakenRF RTL-SDR kernel driver
+4. Install custom KrakenRF RTL-SDR kernel driver
 ```
 cd ~/
 git clone https://github.com/krakenrf/librtlsdr
@@ -47,7 +60,7 @@ echo 'blacklist dvb_usb_rtl28xxu' | sudo tee --append /etc/modprobe.d/blacklist-
 
 Restart the system ```sudo reboot```
 
-3. navigate to ```RF/src/kraken/heimdall_daq_fw/Firmware/_daq_core``` 
+5. navigate to ```RF/src/kraken/heimdall_daq_fw/Firmware/_daq_core``` 
 
 Copy librtlsdr library and includes to the _daq_core folder
 ```
@@ -58,7 +71,7 @@ cp ~/librtlsdr/include/rtl-sdr_export.h .
 
 Run ```make``` to build the data acquisition firmware
 
-4. To run the krakensdr direction of arrival code run ```./start_kraken.sh```
+6. To run the krakensdr direction of arrival code run ```./start_kraken.sh```
 
 ## PlutoSDR
 To use the PlutoSDR there is a quick guide on analogs [page](https://wiki.analog.com/university/tools/pluto/users/quick_start) to follow.
