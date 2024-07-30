@@ -75,3 +75,12 @@ data = sdr.rx()
 
 ## UHD
 Clone the [AntSDR UHD repo](https://github.com/MicroPhase/antsdr_uhd) and run their [Quick start guide](https://github.com/MicroPhase/antsdr_uhd). 
+
+## HackRF
+
+```sudo apt install hackrf sudo hackrf_info```
+
+Download hackrf-2024.02.1 from releses at greatscottgadgets/hackrf github cd Downloads/hackrf-2024.02.1/firmware-bin hackrf_spiflash -w hackrf_one_usb.bin
+
+hackrf_info should now display: Firmware Version: 2024.02.1
+
