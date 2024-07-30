@@ -20,6 +20,9 @@ pip install pyargus
 
 1. Get required linux packages 
 ``` sudo apt-get install -y libzmq3-dev libusb-1.0-0-dev clang cmake make```
+
+if there are issues with clang this command can help resolve it ```sudo apt-get install libstdc++-dev```
+
 2. Install kfr 
 ```
 git clone https://github.com/krakenrf/kfr /tmp/kfr && \
