@@ -50,9 +50,7 @@ cp ~/librtlsdr/include/rtl-sdr_export.h .
 
 Run ```make``` to build the data acquisition firmware
 
-4. Navigate back into root of the repo and run ```docker build -t kraken .``` to build the docker image
-
-5. To run the krakensdr direction of arrival code run ```./start.sh```
+4. To run the krakensdr direction of arrival code run ```./start_kraken.sh```
 
 ## PlutoSDR
 To use the PlutoSDR there is a quick guide on analogs [page](https://wiki.analog.com/university/tools/pluto/users/quick_start) to follow.
