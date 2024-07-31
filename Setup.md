@@ -19,7 +19,17 @@ pip install pyargus
 ## Kraken
 
 1. Get required linux packages 
-``` sudo apt-get install -y libzmq3-dev libusb-1.0-0-dev clang cmake make```
+``` 
+sudo apt-get install -y \
+libzmq3-dev \
+libusb-1.0-0-dev \
+clang \ 
+cmake \
+make \
+docker \
+docker-compose \
+xorg
+```
 
 if there are issues with clang this command can help resolve it ```sudo apt-get install libstdc++-dev```
 
@@ -70,6 +80,8 @@ cp ~/librtlsdr/include/rtl-sdr_export.h .
 Run ```make``` to build the data acquisition firmware
 
 6. To run the krakensdr direction of arrival code run ```./start_kraken.sh```
+
+NOTE: In order to display the graph on your screen you have to use ubuntu-xorg as your display server protocol. To change this log out and and press the cog in the bottom right.
 
 ## PlutoSDR
 To use the PlutoSDR there is a quick guide on analogs [page](https://wiki.analog.com/university/tools/pluto/users/quick_start) to follow.
