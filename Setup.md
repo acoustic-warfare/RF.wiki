@@ -90,7 +90,7 @@ To use the PlutoSDR there is a quick guide on analogs [page](https://wiki.analog
 ### Using Python for the PlutoSDR.
 To be able to use python with PlutoSDR there is a [guide.](https://wiki.analog.com/resources/tools-software/linux-software/pyadi-iio)
 
-example code: 
+Example code: 
 
 ```
 import adi
