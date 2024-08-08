@@ -86,12 +86,11 @@ NOTE: In order to display the graph on your screen you have to use ubuntu-xorg a
 ## PlutoSDR
 To use the PlutoSDR there is a quick guide on analogs [page](https://wiki.analog.com/university/tools/pluto/users/quick_start) to follow.
 
+
 ### Using Python for the PlutoSDR.
-To be able to use python with Pluto you need to install the adi library. This can be done by:
+To be able to use python with PlutoSDR there is a [guide.](https://wiki.analog.com/resources/tools-software/linux-software/pyadi-iio)
 
-`pip install pyadi-iio`
-
-and then to use the library:
+example code: 
 
 ```
 import adi
